@@ -2,15 +2,15 @@
 
 #### Your name
 
-TODO
+Ella Osthaus
 
 #### Your section leader's name
 
-TODO
+Behruz Omonullaev
 
 #### Project title
 
-TODO
+Geocities Homepage
 
 ***
 
@@ -18,12 +18,12 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-TODO
+I have finished the layout of each webpages. I am almost finished with the index.html (just need to add one more thing) and I started working on movies.html.
 
 #### What have you not done for your project yet?
 
-TODO
+I have not started working on the other files, but it shouldn't be too difficult once movies.html is finished because they all have similar content/layout.
 
 #### What problems, if any, have you encountered?
 
-TODO
+I had some trouble with formatting and how it works with HTML/CSS, but I was able to figure it out.
