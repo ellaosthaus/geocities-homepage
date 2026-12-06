@@ -102,12 +102,10 @@
                         </div>
                         <button class="slider-arrow" type="button" aria-label="Next album cover">&#10095;</button>
                         <div class="slider-dots" aria-label="Choose an album cover"></div>
-                         <!-- SCM Music Player https://scmplayer.net -->
-                    <script type="text/javascript" src="https://scmplayer.net/script.scm.js" 
-data-config="{'skin':'skins/aquaPink/skin.css','volume':50,'shuffle':false,'repeat':1,'showplaylist':false,'playlist':[{'title':'Caught a Lite Sneeze','url':'https://www.youtube.com/watch?v=TFOMvxWz6Q0'},{'title':'Purple','url':'https://www.youtube.com/watch?v=nXIXeFgBAa8'},{'title':'Cornflake Girl','url':'https://www.youtube.com/watch?v=S9F1axV6TeA'},{'title':'The Walk','url':'https://www.youtube.com/watch?v=cEQWvJ1bZVg'},{'title':'Regret','url':'https://www.youtube.com/watch?v=p5V_jUncesw'},{'title':'Hands Clean','url':'https://www.youtube.com/watch?v=AM_liRkPwdg'},{'title':'Cath...','url':'https://www.youtube.com/watch?v=urpttu-fcL0'},{'title':'Headlock','url':'https://www.youtube.com/watch?v=IXdIxKQ-qWQ'},{'title':'The Cure','url':'https://www.youtube.com/watch?v=LuxizOvIbog'},{'title':'Maybe California','url':'https://www.youtube.com/watch?v=FnIYT2KbGSw'},{'title':'Cosmic Love','url':'https://www.youtube.com/watch?v=S-Lo1wxuB7s'}]}" ></script>
-                    <!-- SCM Music Player script end -->
+                        
                     </div></div>
-                    
+                    <!-- Music player from 404 city (linked on resource page) -->
+                    <script src="musicPlayer.js" data-finishmode="next" data-randomstart="false" data-playlist="playlist.js"></script>
                     
                 </main>
                 
@@ -120,7 +118,7 @@ data-config="{'skin':'skins/aquaPink/skin.css','volume':50,'shuffle':false,'repe
         </div></div></div><div class="box-bottom"><div class="s01"></div></div></div>
         <!-- THIS IS THE CSS !-->
         <style>
-
+            
         .showsbg, .showsinner { box-sizing: border-box;}
 
         .showsbg {
@@ -359,12 +357,12 @@ data-config="{'skin':'skins/aquaPink/skin.css','volume':50,'shuffle':false,'repe
             font-style: italic;
         }
 
-        button:hover{
+        .navinner button:hover{
             background-image: lighter;
             filter: brightness(1.2); 
         }
 
-        button{
+        .navinner button{
             background-image: url('https://i.pinimg.com/736x/b6/f5/80/b6f580c9e415d0b30e5b6a88de59e0dc.jpg');
             background-size: cover;
             color: #ffd9ef;
